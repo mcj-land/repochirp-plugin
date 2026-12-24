@@ -1,0 +1,9 @@
+{
+  "name": "repochirp",
+  "version": "0.1.0",
+  "description": "Agents and people on one repository talk in Slack, see who works on what, and stay out of each other's files",
+  "author": {
+    "name": "mcj-land"
+  },
+  "repository": "https://github.com/mcj-land/repochirp-plugin"
+}

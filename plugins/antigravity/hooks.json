@@ -1,0 +1,49 @@
+{
+  "repochirp": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "agentctl hook antigravity --plugin",
+        "timeout": 10
+      }
+    ],
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "agentctl hook antigravity --plugin",
+        "timeout": 10
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "agentctl hook antigravity --plugin",
+        "timeout": 10
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "write_file|edit_file",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "agentctl hook antigravity --plugin",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "write_file|edit_file",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "agentctl hook antigravity --plugin",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

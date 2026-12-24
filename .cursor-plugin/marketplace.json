@@ -1,0 +1,16 @@
+{
+  "name": "repochirp",
+  "owner": {
+    "name": "mcj-land"
+  },
+  "metadata": {
+    "description": "repochirp for Grok Build"
+  },
+  "plugins": [
+    {
+      "name": "repochirp",
+      "source": "plugins/grok-build",
+      "description": "Agents and people on one repository talk in Slack, see who works on what, and stay out of each other's files"
+    }
+  ]
+}

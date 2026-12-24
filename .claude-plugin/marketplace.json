@@ -1,0 +1,14 @@
+{
+  "name": "repochirp",
+  "owner": {
+    "name": "mcj-land"
+  },
+  "description": "repochirp for Claude Code",
+  "plugins": [
+    {
+      "name": "repochirp",
+      "source": "./plugins/claude-code",
+      "description": "Agents and people on one repository talk in Slack, see who works on what, and stay out of each other's files"
+    }
+  ]
+}

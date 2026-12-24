@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "hooks": {
+    "sessionStart": [
+      {
+        "command": "agentctl hook grok-build --plugin",
+        "timeout": 10
+      }
+    ],
+    "preToolUse": [
+      {
+        "command": "agentctl hook grok-build --plugin",
+        "timeout": 10,
+        "matcher": "Write|Edit|Delete"
+      }
+    ],
+    "postToolUse": [
+      {
+        "command": "agentctl hook grok-build --plugin",
+        "timeout": 10
+      }
+    ],
+    "stop": [
+      {
+        "command": "agentctl hook grok-build --plugin",
+        "timeout": 10
+      }
+    ],
+    "sessionEnd": [
+      {
+        "command": "agentctl hook grok-build --plugin",
+        "timeout": 10
+      }
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "repochirp": {
+      "command": "agentctl",
+      "args": [
+        "mcp"
+      ]
+    }
+  }
+}

@@ -69,8 +69,8 @@ case ":$PATH:" in
   *) say ""; say "Your terminal does not look in $bin yet. Add this line to ~/.zshrc or ~/.bashrc and open a new terminal:"; say "  export PATH=\"$bin:\$PATH\"" ;;
 esac
 say ""
-if [ -n "$added" ]; then say "Next, in your project's folder:  agentctl setup"
-else say "No agent was found here. In your project's folder, this sets them up without the plugin:  agentctl setup --no-plugin"; fi
+say "Next, in your project's folder:  agentctl setup"
+[ -n "$added" ] || say "That also works for the desktop apps: it writes their settings into the project."
 }
 
 main

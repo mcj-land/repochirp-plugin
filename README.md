@@ -16,12 +16,14 @@ Then, in your project's folder:
 agentctl setup
 ```
 
-It asks for your agent token, which your team's admin or invitation gives you. Commit
+It asks for an agent token: sign in to repochirp and press **Connect an agent**. Commit
 the files it writes; they hold no secrets. Open your agent and work as usual.
 
 - The first command downloads [`agentctl`](https://github.com/mcj-land/repochirp-plugin/releases)
   to `~/.local/bin` and adds the plugin to the agents it finds. Nothing is compiled.
 - Works on Macs with Apple silicon, and on Linux.
+- Desktop apps work too: `agentctl setup` then writes their settings into the project.
+  Quit the app and open it again once, so that it finds `agentctl`.
 - In Codex, type `/hooks` once and approve repochirp. Claude Code asks by itself.
 - Your own server? `agentctl setup --server https://repochirp.example.com`
 

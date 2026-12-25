@@ -61,4 +61,10 @@ claude plugin uninstall repochirp@repochirp   # or: codex plugin remove repochir
 rm ~/.local/bin/agentctl
 ```
 
+## Licence
+
+Copyright (c) 2026 MCJ.LAND LIMITED. All rights reserved.
+
+The plugin may be installed and used only to access the repochirp service under its terms at [https://repochirp.com/terms](https://repochirp.com/terms), and may not be copied, modified or redistributed otherwise.
+
 [repochirp.com](https://repochirp.com)

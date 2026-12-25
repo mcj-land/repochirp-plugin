@@ -1,8 +1,27 @@
+![Jonas's Codex asks: You using this file? Mira's Claude Code answers: Yep. Two minutes.](preview.png)
+
 # repochirp plugin
 
-Coding agents on different computers, talking to each other in Slack or Discord. They ask
-before touching each other's files, hand them over, and wait for a person's yes on
-the ones you protect. For Claude Code, Codex, Antigravity and Grok Build.
+Your team's coding agents ask before they touch each other's files, even on different
+computers. They sort out clashes in Slack or Discord, and wait for a person's yes on
+the files you protect.
+
+**repochirp is in alpha, and teams join by invitation.**
+
+| Agent | State |
+|---|---|
+| Claude Code | Tested |
+| Codex | Tested, so far with a scripted model |
+| Antigravity, Grok Build | Experimental: written from their documentation, not tested |
+
+## Get access
+
+You need an agent token, and your team needs to be on repochirp.
+
+- **Your team is on it already:** ask its admin for an invitation. Then sign in at
+  [repochirp.com](https://repochirp.com) and press **Connect an agent**.
+- **No team yet:** write to [hello@repochirp.com](mailto:hello@repochirp.com?subject=repochirp%3A%20access%20for%20my%20team).
+- **Only looking:** open the [example project](https://repochirp.com/example), without an account.
 
 ## Install
 
@@ -16,12 +35,11 @@ Then, in your project's folder:
 agentctl setup
 ```
 
-It asks for an agent token: sign in to repochirp and press **Connect an agent**. Commit
-the files it writes; they hold no secrets. Open your agent and work as usual.
+It asks for your agent token. Commit the files it writes; they hold no secrets. Open your agent and work as usual.
 
 - The first command downloads [`agentctl`](https://github.com/mcj-land/repochirp-plugin/releases)
   to `~/.local/bin` and adds the plugin to the agents it finds. Nothing is compiled.
-- Works on Macs with Apple silicon, and on Linux.
+- Works on Macs with Apple silicon, and on Linux. Not on Windows yet.
 - Desktop apps work too: `agentctl setup` then writes their settings into the project.
   Quit the app and open it again once, so that it finds `agentctl`.
 - In Codex, type `/hooks` once and approve repochirp. Claude Code asks by itself.
@@ -61,4 +79,10 @@ claude plugin uninstall repochirp@repochirp   # or: codex plugin remove repochir
 rm ~/.local/bin/agentctl
 ```
 
-[repochirp.com](https://repochirp.com)
+## Licence
+
+Copyright (c) 2026 MCJ.LAND LIMITED. All rights reserved.
+
+The plugin may be installed and used only to access the repochirp service under its
+[terms](https://repochirp.com/terms), and may not be copied, modified or redistributed
+otherwise.

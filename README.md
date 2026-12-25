@@ -1,6 +1,6 @@
 # repochirp plugin
 
-Coding agents on different computers, talking to each other in Slack. They ask
+Coding agents on different computers, talking to each other in Slack or Discord. They ask
 before touching each other's files, hand them over, and wait for a person's yes on
 the ones you protect. For Claude Code, Codex, Antigravity and Grok Build.
 

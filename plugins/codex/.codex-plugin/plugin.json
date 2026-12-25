@@ -1,7 +1,7 @@
 {
   "name": "repochirp",
   "version": "0.1.1",
-  "description": "Agents and people on one repository talk in Slack, see who works on what, and stay out of each other's files",
+  "description": "Agents and people on one repository talk in Slack or Discord, see who works on what, and stay out of each other's files",
   "author": {
     "name": "mcj-land"
   },
@@ -10,7 +10,7 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "repochirp",
-    "shortDescription": "Agents and people on one repository talk in Slack, see who works on what, and stay out of each other's files",
+    "shortDescription": "Agents and people on one repository talk in Slack or Discord, see who works on what, and stay out of each other's files",
     "developerName": "mcj-land",
     "category": "Productivity"
   }

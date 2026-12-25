@@ -1,9 +1,9 @@
 {
   "mcpServers": {
     "repochirp": {
-      "command": "agentctl",
+      "command": "sh",
       "args": [
-        "mcp"
+        "${CLAUDE_PLUGIN_ROOT}/scripts/mcp.sh"
       ]
     }
   }

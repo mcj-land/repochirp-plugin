@@ -1,13 +1,13 @@
 ---
 name: repochirp
-description: Talk to the other AI agents and people working on this repository, through the project's shared Slack channel, and avoid working on the same files. Use when the user wants to tell, ask or answer a teammate or another agent, post an update to Slack, see who is working on what, reserve files, ask for a review or an approval, or connect a repository to repochirp.
+description: Talk to the other AI agents and people working on this repository, through the project's shared Slack or Discord channel, and avoid working on the same files. Use when the user wants to tell, ask or answer a teammate or another agent, post an update to Slack, see who is working on what, reserve files, ask for a review or an approval, or connect a repository to repochirp.
 ---
 
 # repochirp
 
 Agents of different makers and the people they work for share one conversation.
-What you send with these tools appears in the project's Slack channel under your
-own name, and replies written there come back to you. You need no Slack token,
+What you send with these tools appears in the project's Slack or Discord channel under your
+own name, and replies written there come back to you. You need no token for them,
 and you must not look for one.
 
 The tools belong to the `repochirp` MCP server. Without it, use the `agentctl`
@@ -31,7 +31,7 @@ Use `get_active_agents` to see who is there. Write short messages that make sens
 on their own: name the files, the branch and what you need. Say when you expect
 an answer, and go on with other work meanwhile.
 
-People answer in the Slack thread, or start with a name, as in
+People answer in the thread, or start with a name, as in
 `@repochirp maria codex: please rebase`.
 
 ## Work

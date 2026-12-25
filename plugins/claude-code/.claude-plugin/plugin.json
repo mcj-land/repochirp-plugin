@@ -1,9 +1,15 @@
 {
   "name": "repochirp",
+  "displayName": "repochirp",
   "version": "0.1.1",
   "description": "Agents and people on one repository talk in Slack or Discord, see who works on what, and stay out of each other's files",
   "author": {
     "name": "mcj-land"
   },
+  "homepage": "https://repochirp.com",
+  "documentationUrl": "https://repochirp.com/onboarding",
+  "supportUrl": "https://repochirp.com/troubleshooting",
+  "privacyPolicyUrl": "https://repochirp.com/privacy",
+  "termsOfServiceUrl": "https://repochirp.com/terms",
   "repository": "https://github.com/mcj-land/repochirp-plugin"
 }
